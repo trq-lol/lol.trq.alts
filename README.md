@@ -26,7 +26,7 @@ Java 25. Gson comes in as a dependency. Microsoft sign-in needs your own Azure a
 
 ## Installation
 
-Replace `VERSION` with a [release tag](https://github.com/trq-lol/lol.trq.alts/releases), for example `v1.0.0`.
+Replace `VERSION` with a [release tag](https://github.com/trq-lol/lol.trq.alts/releases), for example `v1.1.0`.
 
 <details>
 <summary>Gradle (Groovy)</summary>

@@ -14,7 +14,7 @@ dependencies {
 }
 ```
 
-Replace `VERSION` with a [release tag](https://github.com/trq-lol/lol.trq.alts/releases), for example `v1.0.0`. Releases
+Replace `VERSION` with a [release tag](https://github.com/trq-lol/lol.trq.alts/releases), for example `v1.1.0`. Releases
 up to 0.11.1 are not served under this coordinate.
 
 You need Java 25. Gson comes in as a dependency. In a named module, add `requires lol.trq.alts;`.

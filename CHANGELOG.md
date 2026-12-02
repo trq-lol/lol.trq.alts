@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-02
+
 ### Added
 
 - The vault reaches AVP hosts over the gRPC profile (AVP SPEC 10.3) as well as HTTP/JSON, through a
@@ -40,6 +42,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   Bouncy Castle's cofactored verifier would accept signatures over mixed-order keys that SPEC 2 rejects.
 - Scheduled waits and the browser sign-in timeout run on one library timer thread instead of
   `CompletableFuture.delayedExecutor`/`orTimeout`, whose back-ported forms block the calling thread.
+
+### Changed
+
+- Gson, an `api` dependency that hosts receive transitively, is now 2.15.0 (was 2.14.0).
 
 ## [1.0.0] - 2026-11-14
 
